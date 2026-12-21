@@ -1,0 +1,176 @@
+{
+ "spec": "ohana-pit-sessions-bridge/0.1",
+ "generated": "2026-12-21",
+ "note": "pit sessions (our recordings, Drive/R2) matched by title to the organiser's official recording already on Ethereum TV; score = difflib ratio on normalised titles; only >= 0.8 kept, all read by a human-shaped eye",
+ "pits": {
+  "praguepit": {
+   "pit": "https://shakaleikaumaka.github.io/praguepit/",
+   "ethereum_tv_event": "https://ethereumtv.co/events/ethprague-2026",
+   "sessions": 30,
+   "matched": 15,
+   "rows": [
+    {
+     "session_id": "1ib51kuAbxFSDPIkPXvp1R1DNNednMGiX",
+     "session_title": "Beyond Unit Tests — Beginner Fuzzing with Wake 5 — 0",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1ib51kuAbxFSDPIkPXvp1R1DNNednMGiX/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/beyond-unit-tests-beginner-fuzzing-wake-5-0-prevratil",
+     "ethereum_tv_title": "Beyond Unit Tests: Beginner Fuzzing with Wake 5.0",
+     "score": 1.0
+    },
+    {
+     "session_id": "11bC4QHCmDak8TrlIyFX__lXHLqgZHnQt",
+     "session_title": "Everything Feels Wrong Until It Isn — t — How Web3 Breaks User Intuition",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/11bC4QHCmDak8TrlIyFX__lXHLqgZHnQt/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/everything-feels-wrong-until-it-isnt-how-web3-breaks-chevan",
+     "ethereum_tv_title": "Everything Feels Wrong Until It Isn’t: How Web3 Breaks User Intuition - Saadya 'Nick' Chevan",
+     "score": 0.88
+    },
+    {
+     "session_id": "1pPc4_eDfAYgzK3HW5xI_ukp8pMCmfKhN",
+     "session_title": "From Temporary Gatherings to Durable Institutions",
+     "session_date": "2026-05-09",
+     "pit_media": "https://drive.google.com/file/d/1pPc4_eDfAYgzK3HW5xI_ukp8pMCmfKhN/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/temporary-gatherings-durable-institutions-felix-fritsch",
+     "ethereum_tv_title": "From Temporary Gatherings to Durable Institutions - Felix Fritsch",
+     "score": 0.88
+    },
+    {
+     "session_id": "1Tzu9IWY1RyQR5-FHfv-9oNii76Z3VmZX",
+     "session_title": "Hackathon Playbook: From First Timer to Finalist",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1Tzu9IWY1RyQR5-FHfv-9oNii76Z3VmZX/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/hackathon-playbook-first-timer-finalist-park",
+     "ethereum_tv_title": "Hackathon Playbook: From First Timer to Finalist",
+     "score": 1.0
+    },
+    {
+     "session_id": "1KTpLN2B0YQRVeWg4coAvYeOFTM13NKoR",
+     "session_title": "How to: Apify × x402",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1KTpLN2B0YQRVeWg4coAvYeOFTM13NKoR/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/how-apify-x402-kopecky",
+     "ethereum_tv_title": "How to: Apify + x402",
+     "score": 1.0
+    },
+    {
+     "session_id": "1IeZ0z2KNtmGMceEBnpD4br3sPvcNnqWg",
+     "session_title": "Introduction to Plank, a New EVM Language",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1IeZ0z2KNtmGMceEBnpD4br3sPvcNnqWg/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/introduction-plank-new-evm-language-philogy",
+     "ethereum_tv_title": "Introduction to Plank, a New EVM Language",
+     "score": 1.0
+    },
+    {
+     "session_id": "1JSzl3QmEM-FliZ3sMcTBku7a-j3cjCXZ",
+     "session_title": "OpenSigner — Open-Source Self-Hostable Wallet Key Management",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1JSzl3QmEM-FliZ3sMcTBku7a-j3cjCXZ/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/opensigner-open-source-self-hostable-wallet-key-alavedra",
+     "ethereum_tv_title": "OpenSigner: Open-Source Self-Hostable Wallet Key Management - Jaume",
+     "score": 0.95
+    },
+    {
+     "session_id": "1mqWp5tAk_o1NVmpocbOjaqztUjpZXrY7",
+     "session_title": "Orbitport — Bridging the Gap to Orbital Compute",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1mqWp5tAk_o1NVmpocbOjaqztUjpZXrY7/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/orbitport-bridging-gap-orbital-compute-yahalom",
+     "ethereum_tv_title": "Orbitport: Bridging the Gap to Orbital Compute",
+     "score": 1.0
+    },
+    {
+     "session_id": "1k-l6hTu4USU5WDgOHeneGiOWMDDj3aqi",
+     "session_title": "Risk Ratings — The Missing Piece for DeFi & Onchain Finance Mass Adoption",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1k-l6hTu4USU5WDgOHeneGiOWMDDj3aqi/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/risk-ratings-missing-piece-defi-onchain-finance-mass-massari",
+     "ethereum_tv_title": "Risk Ratings: The Missing Piece for DeFi & Onchain Finance Mass Adoption - Mike Massari",
+     "score": 0.91
+    },
+    {
+     "session_id": "1DIgceHCylll80EGjh1c0SsRmepDjAcWY",
+     "session_title": "Specifying and Verifying Smart Contracts",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1DIgceHCylll80EGjh1c0SsRmepDjAcWY/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/specifying-verifying-smart-contracts-komel",
+     "ethereum_tv_title": "Specifying and Verifying Smart Contracts",
+     "score": 1.0
+    },
+    {
+     "session_id": "1COCetp718B9S0WqzsMt8TwJpTZMJrspB",
+     "session_title": "The Risks and Opportunities of Agentic Development",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1COCetp718B9S0WqzsMt8TwJpTZMJrspB/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/risks-opportunities-agentic-development-noah-marconi",
+     "ethereum_tv_title": "The Risks and Opportunities of Agentic Development - Noah Marconi",
+     "score": 0.88
+    },
+    {
+     "session_id": "18Cf53bnny8F-zY5VrTfIzGAgxqKw9R3O",
+     "session_title": "The UX gap in stablecoin payments",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/18Cf53bnny8F-zY5VrTfIzGAgxqKw9R3O/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/ux-gap-stablecoin-payments-mely-eth",
+     "ethereum_tv_title": "The UX Gap In Stablecoin Payments",
+     "score": 1.0
+    },
+    {
+     "session_id": "1pprFQkyf5FvKvt4nkMzPisOwfLgz-LCD",
+     "session_title": "What to Build on Ethereum That — s Not DeFi",
+     "session_date": "2026-05-09",
+     "pit_media": "https://drive.google.com/file/d/1pprFQkyf5FvKvt4nkMzPisOwfLgz-LCD/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/what-build-ethereum-thats-not-defi-tereza-bizkova",
+     "ethereum_tv_title": "What to Build on Ethereum That's Not DeFi - Tereza Bizkova",
+     "score": 0.85
+    },
+    {
+     "session_id": "1UkZdDJHndV5kwAsida9sLyB81p6XhI0l",
+     "session_title": "Your Data Doesn't Die — It Becomes an Asset, an Agent, and a Governance Problem",
+     "session_date": "2026-05-09",
+     "pit_media": "https://drive.google.com/file/d/1UkZdDJHndV5kwAsida9sLyB81p6XhI0l/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/your-data-doesnt-die-it-becomes-asset-agent-paterova",
+     "ethereum_tv_title": "Your Data Doesn’t Die - It Becomes an Asset, an Agent, and a Governance Problem - Jitka Paterova",
+     "score": 0.91
+    },
+    {
+     "session_id": "1wfq5x5zRItw4nWexoWLpNC3FnHRA683G",
+     "session_title": "zk-Based Consensus Proofs — Making Stateless Ethereum Practical",
+     "session_date": "2026-05-08",
+     "pit_media": "https://drive.google.com/file/d/1wfq5x5zRItw4nWexoWLpNC3FnHRA683G/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/zk-based-consensus-proofs-making-stateless-ethereum-kux",
+     "ethereum_tv_title": "zk-Based Consensus Proofs: Making Stateless Ethereum Practical - Steffen Kux",
+     "score": 0.91
+    }
+   ]
+  },
+  "4seaspit": {
+   "pit": "https://4seaspit.com/pit/",
+   "ethereum_tv_event": "https://ethereumtv.co/events/ethchiangmai-2025",
+   "sessions": 29,
+   "matched": 2,
+   "rows": [
+    {
+     "session_id": "1ulwW2HGb4maeNCg27iSlc7AbkIIuHc2e",
+     "session_title": "ETHChiangmai Hackathon Top Demo Presentations 2026",
+     "session_date": "2026-02-02",
+     "pit_media": "https://drive.google.com/file/d/1ulwW2HGb4maeNCg27iSlc7AbkIIuHc2e/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/ethchiangmai-2026-hackathon-top-demo-presentations",
+     "ethereum_tv_title": "ETHChiangmai 2026 Hackathon: Top Demo Presentations",
+     "score": 0.9
+    },
+    {
+     "session_id": "1bCOganv1iUdFQxnAl-XJd4VAIKy03Kbx",
+     "session_title": "ETHChiangmai Future Summit 2026 — Live at Chiang Mai University Convention Center",
+     "session_date": "2026-02-03",
+     "pit_media": "https://drive.google.com/file/d/1bCOganv1iUdFQxnAl-XJd4VAIKy03Kbx/view",
+     "ethereum_tv": "https://ethereumtv.co/talks/ethchiangmai-future-summit-2026-full-day",
+     "ethereum_tv_title": "ETHChiangmai Future Summit 2026: Full Day at Chiang Mai University",
+     "score": 0.81
+    }
+   ]
+  }
+ }
+}
