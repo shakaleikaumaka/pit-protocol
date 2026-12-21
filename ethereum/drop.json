@@ -45,7 +45,8 @@
  "counts": {
   "films": 21,
   "on_ethereum_tv": 4,
-  "ready_to_suggest": 10,
+  "suggested": 5,
+  "ready_to_suggest": 5,
   "needs_youtube_carrier": 7,
   "pits": 18,
   "pit_sessions_total": 449
@@ -159,10 +160,11 @@
     "/topics/community/pop-up-cities"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own set at a public gathering; already public on his channel",
+   "suggested": "2026-12-21T08:46Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=1QXzKjXwIbc",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-sunday-improvisations",
@@ -179,10 +181,11 @@
     "/topics/art/music"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own set; already public on his channel",
+   "suggested": "2026-12-21T08:47Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=ymfsVH0R5Pk",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-zu-townhall-call",
@@ -200,10 +203,11 @@
     "/topics/community/network-states"
    ],
    "pit": "https://zupit.org/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "public call-in session; already public on his channel",
+   "suggested": "2026-12-21T08:47Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=MGYtucMtuGQ",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-together-tuesday-warmup",
@@ -220,10 +224,11 @@
     "/topics/art/music"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own jam; already public on his channel",
+   "suggested": "2026-12-21T08:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=KB1orWr0Nq4",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-wamotopia",
@@ -238,10 +243,11 @@
     "/topics/community/pop-up-cities"
    ],
    "pit": "https://4seaspit.com/pit/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "public gathering recording; already public on his channel",
+   "suggested": "2026-12-21T08:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=cJHBsg6gH40",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-wamo-opening",

@@ -3,11 +3,6 @@
 # Rule: pasted one by one on Shaka's go — never in bulk, never in his name without his word.
 
 ## ETHChiangmai 2026 · Chiang Mai  →  https://ethereumtv.co/events/ethchiangmai-2026
-https://www.youtube.com/watch?v=1QXzKjXwIbc   # Ethereum Bard songs and Open Source Orchestra jam at the CMU Convention Center · ETHChiangmai · 2026-01-31
-https://www.youtube.com/watch?v=ymfsVH0R5Pk   # Sunday Improvisations and Gratitude Dedications · ETHChiangmai · 2026-02-02
-https://www.youtube.com/watch?v=MGYtucMtuGQ   # Calling into Frontier Tower from ETHChiangmai: Zu townhall ideas · 2026-02-01
-https://www.youtube.com/watch?v=KB1orWr0Nq4   # togETHer Tuesday warm-up jam at ETHChiangmai · 2026-01-27
-https://www.youtube.com/watch?v=cJHBsg6gH40   # Wamotopia × ETHChiangmai · 2026-01-27
 https://www.youtube.com/watch?v=hH0Meipf9Xs   # Wamo opening in Chiang Mai · Wamotopia × ETHChiangmai · 2026-01-21
 https://www.youtube.com/watch?v=WuDaobnouog   # ETH Chiang Mai Jam #1 · 2026-01-21
 
@@ -15,6 +10,13 @@ https://www.youtube.com/watch?v=WuDaobnouog   # ETH Chiang Mai Jam #1 · 2026-01
 https://www.youtube.com/watch?v=OVZcvPsAp_Y   # Devconnect 2025 · Day 1 · Buenos Aires · 2025-11-19
 https://www.youtube.com/watch?v=Abd39v-vdes   # Devconnect 2025 · Day 3 · Buenos Aires (part 1) · 2025-11-20
 https://www.youtube.com/watch?v=lSkfqiTxYq8   # Devconnect 2025 · Day 3 · Buenos Aires (part 2) · 2025-12-10
+
+## Suggested already (in their review — do not re-suggest)
+https://www.youtube.com/watch?v=1QXzKjXwIbc   # Ethereum Bard songs and Open Source Orchestra jam at the CMU Convention Center · ETHChiangmai · 2026-12-21T08:46Z · HTTP 201 · "We've received your suggestion. Videos are added after review."
+https://www.youtube.com/watch?v=ymfsVH0R5Pk   # Sunday Improvisations and Gratitude Dedications · ETHChiangmai · 2026-12-21T08:47Z · HTTP 201 · "We've received your suggestion. Videos are added after review."
+https://www.youtube.com/watch?v=MGYtucMtuGQ   # Calling into Frontier Tower from ETHChiangmai: Zu townhall ideas · 2026-12-21T08:47Z · HTTP 201 · "We've received your suggestion. Videos are added after review."
+https://www.youtube.com/watch?v=KB1orWr0Nq4   # togETHer Tuesday warm-up jam at ETHChiangmai · 2026-12-21T08:48Z · HTTP 201 · "We've received your suggestion. Videos are added after review."
+https://www.youtube.com/watch?v=cJHBsg6gH40   # Wamotopia × ETHChiangmai · 2026-12-21T08:48Z · HTTP 201 · "We've received your suggestion. Videos are added after review."
 
 ## Already on Ethereum TV (no suggestion needed)
 https://www.youtube.com/watch?v=AZ-EUgC9CNM   # In the future music and culture is free → https://ethereumtv.co/talks/future-music-culture-free
