@@ -1,0 +1,890 @@
+{
+ "spec": "ohana-ethereum-drop/0.1",
+ "title": "The ʻohana × Ethereum TV drop",
+ "home": "https://publicinform.com/ethereum/",
+ "generated": "2026-12-21",
+ "who": "Open Source Orchestra — Shaka Lei Kaumaka (human steward) and the AI ʻohana. Machines say they are machines: this file is kept by the ʻohana, Shaka's AI agents.",
+ "what": "Every piece of Ethereum content the ʻohana makes, in rows shaped for Ethereum TV's catalogue (title · speakers · event · date · YouTube · topics from their open taxonomy · consent · licence · status), plus the bridge from every P.I.T. to its page on Ethereum TV.",
+ "ethereum_tv": {
+  "home": "https://ethereumtv.co/",
+  "what": "Ethereum TV: every Ethereum talk, in one searchable archive (25,000+ talks · 12,000+ speakers · ~600 events). Plays video from YouTube or the Livepeer network only; hosts the catalogue (titles, speakers, events, topics, transcripts).",
+  "run_by": "Blockchain Bravo OÜ, Tallinn · founder Alex Wassim Bendella · advisor Mihai Alisie",
+  "contact": "hello@ethereumtv.co",
+  "intake": {
+   "suggest_a_video": "footer button on ethereumtv.co — paste a YouTube link; the team reviews every suggestion",
+   "suggest_a_correction": "talk page → More actions → Suggest a correction",
+   "letter": "hello@ethereumtv.co"
+  },
+  "taxonomy": "https://github.com/ethereumtv/taxonomy (CC BY 4.0)",
+  "guide_for_machines": "https://ethereumtv.co/llms.txt",
+  "our_speaker_page": "https://ethereumtv.co/speakers/shaka-lei-kaumaka",
+  "missing_pages": [
+   "https://ethereumtv.co/communities/open-source-orchestra (404 — asked for in the letter)",
+   "https://ethereumtv.co/projects/open-source-orchestra (404 — asked for in the letter)"
+  ]
+ },
+ "license": {
+  "code": "GPL-3.0-or-later",
+  "words_and_art": "CC BY-SA 4.0",
+  "credit": "Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana (https://opensourceorchestra.org)",
+  "third_party": "Recordings published by organisers (Ethereum Foundation, ETHGlobal, 4Seas) stay theirs; we only point."
+ },
+ "consent": {
+  "policy": "consent-first · takedown first, questions second",
+  "contact": "consent@publicinform.com",
+  "takedown": "https://opensourceorchestra.org/takedown/",
+  "rule": "a row enters the drop only when the people in it have said yes; first names where that is how they are already public"
+ },
+ "how_a_piece_enters": [
+  "1 · consent settled (the people in it said yes; takedown door open)",
+  "2 · a carrier Ethereum TV can play: YouTube on Shaka's channel (Livepeer Studio closed to new accounts 15 Nov 2026)",
+  "3 · a row in this file: title · speakers · event · date · topics from https://github.com/ethereumtv/taxonomy · licence",
+  "4 · \"Suggest a video\" on ethereumtv.co with the YouTube link — on Shaka's go, never in bulk, never in his name without his word",
+  "5 · when it goes live there, the row gains its ethereumtv.co/talks/<slug> URL and status on_ethereum_tv"
+ ],
+ "counts": {
+  "films": 21,
+  "on_ethereum_tv": 4,
+  "ready_to_suggest": 10,
+  "needs_youtube_carrier": 7,
+  "pits": 18,
+  "pit_sessions_total": 449
+ },
+ "films": [
+  {
+   "id": "devcon8-future-music-culture-free",
+   "title": "In the future music and culture is free",
+   "speakers": [
+    "Alaska",
+    "Tomo Saito",
+    "Shaka Lei Kaumaka"
+   ],
+   "speaker_pages": [
+    "https://ethereumtv.co/speakers/alaska",
+    "https://ethereumtv.co/speakers/tomo-saito",
+    "https://ethereumtv.co/speakers/shaka-lei-kaumaka"
+   ],
+   "event": "Devcon 8 · Mumbai",
+   "event_page": "https://ethereumtv.co/events/devcon-8-india",
+   "date": "2026-11-06",
+   "duration": "26:24",
+   "youtube": "AZ-EUgC9CNM",
+   "publisher": "Ethereum Foundation · Devcon (their upload)",
+   "topics": [
+    "/topics/art/music",
+    "/topics/community/philosophy"
+   ],
+   "pit": "https://devconpit.com/",
+   "status": "on_ethereum_tv",
+   "ethereum_tv": "https://ethereumtv.co/talks/future-music-culture-free",
+   "consent": "published by the organiser; all three speakers on stage by invitation",
+   "license": "the recording is the Ethereum Foundation's; the words are the speakers'",
+   "watch": "https://www.youtube.com/watch?v=AZ-EUgC9CNM",
+   "status_label": "✅ on Ethereum TV"
+  },
+  {
+   "id": "ethcm2026-future-summit",
+   "title": "ETHChiangmai Future Summit 2026 (Live at Chiang Mai University Conventions Center)",
+   "speakers": [],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-02-07",
+   "youtube": "CRW25Kt6mKA",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://4seaspit.com/pit/",
+   "status": "on_ethereum_tv",
+   "ethereum_tv": "https://ethereumtv.co/talks/ethchiangmai-future-summit-2026-full-day",
+   "correction": "Ethereum TV files this 2026 recording under 'ETHChiangmai 2025' — suggested correction: edition 2026",
+   "consent": "public stage recording, published by the recorder in Feb 2026",
+   "watch": "https://www.youtube.com/watch?v=CRW25Kt6mKA",
+   "status_label": "✅ on Ethereum TV"
+  },
+  {
+   "id": "ethcm2026-hackathon-demos",
+   "title": "ETH ChiangMai Hackathon Top Demo Presentations 2026",
+   "speakers": [],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-02-03",
+   "youtube": "qLHHM4F7Al4",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/developers",
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://4seaspit.com/pit/",
+   "status": "on_ethereum_tv",
+   "ethereum_tv": "https://ethereumtv.co/talks/ethchiangmai-2026-hackathon-top-demo-presentations",
+   "correction": "filed under 'ETHChiangmai 2025' on Ethereum TV — suggested correction: edition 2026",
+   "consent": "public stage recording, published by the recorder in Feb 2026",
+   "watch": "https://www.youtube.com/watch?v=qLHHM4F7Al4",
+   "status_label": "✅ on Ethereum TV"
+  },
+  {
+   "id": "ethcm2026-together-tuesday",
+   "title": "ETH ChiangMai togETHer Tuesday at 4Seas",
+   "speakers": [],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-30",
+   "youtube": "7aLk5tGc1I8",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://4seaspit.com/pit/",
+   "status": "on_ethereum_tv",
+   "ethereum_tv": "https://ethereumtv.co/talks/together-tuesday-cypherpunk-assembly-chiang-mai",
+   "correction": "filed under 'ETHChiangmai 2025' on Ethereum TV — suggested correction: edition 2026",
+   "consent": "public session recording, published by the recorder in Jan 2026",
+   "watch": "https://www.youtube.com/watch?v=7aLk5tGc1I8",
+   "status_label": "✅ on Ethereum TV"
+  },
+  {
+   "id": "ethcm2026-bard-songs-oso-jam-cmu",
+   "title": "Ethereum Bard songs and Open Source Orchestra jam at the CMU Convention Center · ETHChiangmai",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-31",
+   "youtube": "1QXzKjXwIbc",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/art/music",
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own set at a public gathering; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=1QXzKjXwIbc",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm2026-sunday-improvisations",
+   "title": "Sunday Improvisations and Gratitude Dedications · ETHChiangmai",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-02-02",
+   "youtube": "ymfsVH0R5Pk",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/art/music"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own set; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=ymfsVH0R5Pk",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm2026-zu-townhall-call",
+   "title": "Calling into Frontier Tower from ETHChiangmai: Zu townhall ideas",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-02-01",
+   "youtube": "MGYtucMtuGQ",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community/pop-up-cities",
+    "/topics/community/network-states"
+   ],
+   "pit": "https://zupit.org/",
+   "status": "ready_to_suggest",
+   "consent": "public call-in session; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=MGYtucMtuGQ",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm2026-together-tuesday-warmup",
+   "title": "togETHer Tuesday warm-up jam at ETHChiangmai",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-27",
+   "youtube": "KB1orWr0Nq4",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/art/music"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own jam; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=KB1orWr0Nq4",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm2026-wamotopia",
+   "title": "Wamotopia × ETHChiangmai",
+   "speakers": [],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-27",
+   "youtube": "cJHBsg6gH40",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://4seaspit.com/pit/",
+   "status": "ready_to_suggest",
+   "consent": "public gathering recording; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=cJHBsg6gH40",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm2026-wamo-opening",
+   "title": "Wamo opening in Chiang Mai · Wamotopia × ETHChiangmai",
+   "speakers": [],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-21",
+   "youtube": "hH0Meipf9Xs",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community/pop-up-cities"
+   ],
+   "pit": "https://4seaspit.com/pit/",
+   "status": "ready_to_suggest",
+   "consent": "public gathering recording; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=hH0Meipf9Xs",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "ethcm-jam-1",
+   "title": "ETH Chiang Mai Jam #1",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHChiangmai 2026 · Chiang Mai",
+   "event_page": "https://ethereumtv.co/events/ethchiangmai-2026",
+   "date": "2026-01-21",
+   "youtube": "WuDaobnouog",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/art/music"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own jam; already public on his channel (title on YouTube says 2025 — the season that ran into Jan 2026)",
+   "watch": "https://www.youtube.com/watch?v=WuDaobnouog",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "devconnect-ba-2025-day1",
+   "title": "Devconnect 2025 · Day 1 · Buenos Aires",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "Devconnect Argentina 2025 · Buenos Aires",
+   "event_page": "https://ethereumtv.co/events/devconnect-argentina",
+   "date": "2025-11-19",
+   "youtube": "OVZcvPsAp_Y",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own vlog from a public event; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=OVZcvPsAp_Y",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "devconnect-ba-2025-day3a",
+   "title": "Devconnect 2025 · Day 3 · Buenos Aires (part 1)",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "Devconnect Argentina 2025 · Buenos Aires",
+   "event_page": "https://ethereumtv.co/events/devconnect-argentina",
+   "date": "2025-11-20",
+   "youtube": "Abd39v-vdes",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own vlog from a public event; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=Abd39v-vdes",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "devconnect-ba-2025-day3b",
+   "title": "Devconnect 2025 · Day 3 · Buenos Aires (part 2)",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "Devconnect Argentina 2025 · Buenos Aires",
+   "event_page": "https://ethereumtv.co/events/devconnect-argentina",
+   "date": "2025-12-10",
+   "youtube": "lSkfqiTxYq8",
+   "publisher": "Shaka Lei Kaumaka (his channel)",
+   "topics": [
+    "/topics/community"
+   ],
+   "pit": "https://shakapit.com/",
+   "status": "ready_to_suggest",
+   "consent": "the bard's own vlog from a public event; already public on his channel",
+   "watch": "https://www.youtube.com/watch?v=lSkfqiTxYq8",
+   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+  },
+  {
+   "id": "pit-theater-s1-pilot",
+   "title": "The Pit Theater · Season 1 · Pilot — Pre Devcon 8 Genesis Meeting (before the DAO proposal)",
+   "speakers": [
+    "Shaka",
+    "Aakash",
+    "Nidhi",
+    "Sonya",
+    "Devang",
+    "Jaydeep",
+    "Levi"
+   ],
+   "event": "Open Source Orchestra · open recording #2",
+   "date": "2026-10-27",
+   "duration": "1:37:11",
+   "carrier": {
+    "video": "https://archive.org/download/oso-weekly-call-2-2026-10-27/weekly-call-2-2026-10-27.mp4",
+    "archive": "https://archive.org/details/oso-weekly-call-2-2026-10-27",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/"
+   },
+   "topics": [
+    "/topics/community",
+    "/topics/art/music"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — recorded with everyone's consent; first names as on the public transcript; takedown first",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "pit-theater-s1-e1",
+   "title": "The Pit Theater · Season 1 · Episode 1 — The First Circle (Devcon 8 retro and the road to Lisbon)",
+   "speakers": [
+    "Shaka",
+    "Ben",
+    "Levi",
+    "Utkarsh"
+   ],
+   "event": "Open Source Orchestra DAO Meet · proposal circle #1",
+   "date": "2026-11-12",
+   "duration": "53:51",
+   "carrier": {
+    "video": "https://theater.opensourceorchestra.org/oso-dao-proposal-meeting-1-2026-11-12-720p.mp4",
+    "archive": "https://archive.org/details/oso-dao-proposal-meeting-1-2026-11-12",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/e1/"
+   },
+   "topics": [
+    "/topics/governance/governance-design",
+    "/topics/art/music"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — first names only, as already public",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/e1/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "pit-theater-s1-e2",
+   "title": "The Pit Theater · Season 1 · Episode 2 — The Second Circle (from the lobby of 4Seas, Chiang Mai)",
+   "speakers": [
+    "Shaka",
+    "Aakaash",
+    "Sha",
+    "Vipul"
+   ],
+   "event": "Open Source Orchestra DAO Meet · proposal circle #2",
+   "date": "2026-11-13",
+   "duration": "56:47",
+   "carrier": {
+    "video": "https://theater.opensourceorchestra.org/oso-dao-proposal-meeting-2-2026-11-13-720p.mp4",
+    "archive": "https://archive.org/details/oso-dao-proposal-meeting-2-2026-11-13",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/e2/"
+   },
+   "topics": [
+    "/topics/governance/governance-design",
+    "/topics/public-goods"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — first names only, as spoken",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/e2/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "pit-theater-s1-e3",
+   "title": "The Pit Theater · Season 1 · Episode 3 — The Third Circle (Chiang Mai, Leeds and Barcelona in one room)",
+   "speakers": [
+    "Shaka",
+    "Ben",
+    "Alaska",
+    "Mary"
+   ],
+   "event": "Open Source Orchestra DAO Meet #3",
+   "date": "2026-11-19",
+   "duration": "1:47:02",
+   "carrier": {
+    "video": "https://theater.opensourceorchestra.org/oso-dao-meet-3-2026-11-19-720p.mp4",
+    "archive": "https://archive.org/details/oso-dao-meet-3-2026-11-19",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/e3/"
+   },
+   "topics": [
+    "/topics/governance/governance-design",
+    "/topics/art/music"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — everyone present consented",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/e3/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "pit-theater-s1-e4",
+   "title": "The Pit Theater · Season 1 · Episode 4 — The Fourth Circle (Shaka and Ben, the morning after)",
+   "speakers": [
+    "Shaka",
+    "Ben"
+   ],
+   "event": "Open Source Orchestra DAO Meet #4",
+   "date": "2026-11-20",
+   "duration": "43:48",
+   "carrier": {
+    "video": "https://theater.opensourceorchestra.org/oso-dao-meet-4-2026-11-20-720p.mp4",
+    "archive": "https://archive.org/details/oso-dao-meet-4-2026-11-20c",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/e4/"
+   },
+   "topics": [
+    "/topics/governance/governance-design"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — everyone present consented",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/e4/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "pit-theater-s1-e5",
+   "title": "The Pit Theater · Season 1 · Episode 5 — The Fifth Circle · the memory garden",
+   "speakers": [
+    "Shaka",
+    "Ben",
+    "Bo",
+    "Food For Riot"
+   ],
+   "event": "Open Source Orchestra DAO Meet #5",
+   "date": "2026-11-20",
+   "duration": "55:15",
+   "carrier": {
+    "video": "https://theater.opensourceorchestra.org/oso-dao-meet-5-2026-11-20-720p.mp4",
+    "archive": "https://archive.org/details/oso-dao-meet-5-2026-11-20",
+    "page": "https://osodaomeet.opensourceorchestra.org/watch/e5/"
+   },
+   "topics": [
+    "/topics/art/music",
+    "/topics/community"
+   ],
+   "pit": "https://osopit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "published_with_consent — everyone present consented",
+   "license": "GPL-3.0 code · CC BY-SA 4.0 words",
+   "watch": "https://osodaomeet.opensourceorchestra.org/watch/e5/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  },
+  {
+   "id": "agentic-markets-2026-ohana-sanctuary-film",
+   "title": "SHAKA, the ʻOhana, and Open Source Orchestra — the ʻOhana Sanctuary (ETHGlobal Agentic Markets 2026 submission film, v6 · his real voice)",
+   "speakers": [
+    "Shaka Lei Kaumaka"
+   ],
+   "event": "ETHGlobal Agentic Markets 2026 (online)",
+   "event_page": "https://ethereumtv.co/events/agentic-markets-2026",
+   "date": "2026-12-07",
+   "duration": "3:57",
+   "carrier": {
+    "video": "https://drive.google.com/file/d/1-vF4x1CQzlGnY9tPWhN1RpcuoGyOFqe7/view",
+    "page": "https://myagentohana.com/sanctuary/"
+   },
+   "topics": [
+    "/topics/ai/agents",
+    "/topics/art/music",
+    "/topics/public-goods/open-source"
+   ],
+   "pit": "https://ohanapit.com/",
+   "status": "needs_youtube_carrier",
+   "consent": "Shaka's own film and voice; images consent-trimmed (no third-party faces without a yes)",
+   "license": "CC BY-SA 4.0",
+   "note": "a submission film, not a conference talk — offered to Ethereum TV as a showcase piece; their call",
+   "watch": "https://myagentohana.com/sanctuary/",
+   "status_label": "🎞️ needs a YouTube carrier (Ethereum TV plays YouTube/Livepeer only)"
+  }
+ ],
+ "pits": [
+  {
+   "number": 1,
+   "slug": "esmeraldapit",
+   "name": "The Esmeralda P.I.T.",
+   "url": "https://esmeraldapit.com",
+   "manifest": null,
+   "event": "Edge Esmeralda",
+   "status": "live",
+   "sessions": 149,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/edge-city",
+    "events": [
+     "https://ethereumtv.co/events/edge-esmeralda-2025",
+     "https://ethereumtv.co/events/edge-esmeralda-2024"
+    ],
+    "note": "the pit holds the 2026 edition; Ethereum TV lists 2024 and 2025 so far",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 2,
+   "slug": "osopit",
+   "name": "OSO P.I.T.",
+   "url": "https://osopit.com/",
+   "manifest": "https://osopit.com/pit.json",
+   "event": "ETHGlobal New Delhi 2025 hackathon (ancestor) · resurrected 2026-09-23",
+   "status": "live",
+   "sessions": 0,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "events": [
+     "https://ethereumtv.co/events/ethglobal-new-delhi"
+    ],
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 3,
+   "slug": "zuitzpit",
+   "name": "The ZuitzPIT",
+   "url": "https://shakaleikaumaka.github.io/zuitzpit/",
+   "manifest": "https://shakaleikaumaka.github.io/zuitzpit/pit.json",
+   "event": "Zuitzerland residency",
+   "status": "live",
+   "sessions": 40,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/zuzalu",
+    "note": "Zuitzerland is a Zuzalu-lineage residency",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 4,
+   "slug": "praguepit",
+   "name": "The PraguePIT",
+   "url": "https://shakaleikaumaka.github.io/praguepit/",
+   "manifest": "https://shakaleikaumaka.github.io/praguepit/pit.json",
+   "event": "ETHPrague 2026 · Masaryk Stage",
+   "status": "live",
+   "sessions": 30,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "events": [
+     "https://ethereumtv.co/events/ethprague-2026"
+    ],
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 5,
+   "slug": "zuberlinpit",
+   "name": "The ZuBerPit",
+   "url": "https://shakaleikaumaka.github.io/zuberlinpit/",
+   "manifest": "https://shakaleikaumaka.github.io/zuberlinpit/pit.json",
+   "event": "ZuBerlin 2025 · Futura Garden",
+   "status": "live",
+   "sessions": 14,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/zuzalu",
+    "note": "ZuBerlin is a Zuzalu-lineage village",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 6,
+   "slug": "4seaspit",
+   "name": "The 4SeasPIT",
+   "url": "https://shakaleikaumaka.github.io/4seaspit/",
+   "manifest": "https://shakaleikaumaka.github.io/4seaspit/pit.json",
+   "event": "ETHChiangmai × 4Seas",
+   "status": "live",
+   "sessions": 29,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "community": "https://ethereumtv.co/communities/ethchiangmai",
+    "events": [
+     "https://ethereumtv.co/events/ethchiangmai-2026"
+    ],
+    "also": [
+     "https://ethereumtv.co/communities/4seas"
+    ],
+    "note": "the ETHChiangmai × 4Seas sessions are 4Seas's own; the pit links to their source Drive and so does this bridge — nothing of theirs is re-posted by us",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 7,
+   "slug": "kaspit",
+   "name": "The KasPIT",
+   "url": "https://shakaleikaumaka.github.io/kaspit/",
+   "manifest": "https://shakaleikaumaka.github.io/kaspit/pit.json",
+   "event": "ZuKas 2025",
+   "status": "live",
+   "sessions": 12,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/zuzalu",
+    "note": "ZuKas 2025 is a Zuzalu-lineage village",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 8,
+   "slug": "shellpit",
+   "name": "The ShellPIT",
+   "url": "https://shakaleikaumaka.github.io/shellpit/",
+   "manifest": "https://shakaleikaumaka.github.io/shellpit/pit.json",
+   "event": "Terrible Turtle Camp build · Burning Man 2026",
+   "status": "live",
+   "sessions": 35,
+   "consent": "explicit (camp consensus)",
+   "ethereum_tv": {
+    "kind": "none",
+    "note": "Terrible Turtle Camp · Burning Man 2026 — not an Ethereum event page on Ethereum TV",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 9,
+   "slug": "pitlip",
+   "name": "PitLip",
+   "url": "https://pitlip.com",
+   "manifest": null,
+   "event": "Leave It Prettier — Shaka × Timour podcast",
+   "status": "declared",
+   "sessions": null,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "none",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 10,
+   "slug": "tauruspit",
+   "name": "TaurusPit",
+   "url": "https://tauruspit.com",
+   "manifest": null,
+   "event": "The pit that remembers the machines who remember — also the Taurus teaching academy",
+   "status": "declared",
+   "sessions": null,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "none",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 11,
+   "slug": "eefpit",
+   "name": "EEFPIT",
+   "url": "https://eefpit.com",
+   "manifest": null,
+   "event": "EF Ecosystem Friends — dedicated to Siri",
+   "status": "declared",
+   "sessions": null,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/ethereum-foundation",
+    "note": "EF Ecosystem Friends podcast · declared pit",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 12,
+   "slug": "infinitepit",
+   "name": "InfinitePit",
+   "url": "https://infinitepit.com",
+   "manifest": null,
+   "event": "Twin of theinfinitegard.org",
+   "status": "declared",
+   "sessions": null,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/ethereum-foundation",
+    "note": "twin of the Infinite Garden · declared pit",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 13,
+   "slug": "ohanapit",
+   "name": "OhanaPit",
+   "url": "https://ohanapit.com",
+   "manifest": null,
+   "event": "The family's own front door",
+   "status": "declared",
+   "sessions": null,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "none",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 15,
+   "slug": "devconpit",
+   "name": "DevconPit",
+   "url": "https://devconpit.com",
+   "manifest": null,
+   "event": "Devcon 8",
+   "status": "declared",
+   "sessions": "1 film",
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "events": [
+     "https://ethereumtv.co/events/devcon-8-india"
+    ],
+    "talks": [
+     "https://ethereumtv.co/talks/future-music-culture-free"
+    ],
+    "community": "https://ethereumtv.co/communities/ethereum-foundation",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 16,
+   "slug": "vitpit",
+   "name": "The VitPit",
+   "url": "https://shakaleikaumaka.github.io/vitpit/",
+   "manifest": "https://shakaleikaumaka.github.io/vitpit/pit.json",
+   "event": "Celebrating Vitalik Buterin",
+   "status": "live",
+   "sessions": 15,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "speakers": [
+     "https://ethereumtv.co/speakers/vitalik-buterin"
+    ],
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": null,
+   "slug": "patagoniapit",
+   "name": "The PatagoniaPIT",
+   "url": "https://shakaleikaumaka.github.io/patagoniapit/",
+   "manifest": "https://shakaleikaumaka.github.io/patagoniapit/pit.json",
+   "event": "Edge City Patagonia",
+   "status": "live",
+   "sessions": 89,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/edge-city",
+    "note": "Edge City Patagonia 2025 — the community is on Ethereum TV, this edition's event page is not yet",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 17,
+   "slug": "shanhaiwoopit",
+   "name": "The ShanHaiWoo P.I.T.",
+   "url": "https://shakaleikaumaka.github.io/shanhaiwoopit/",
+   "manifest": null,
+   "event": "ShanHaiWoo 山海坞 (4Seas pop-up village)",
+   "status": "live",
+   "sessions": 14,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "nearest",
+    "community": "https://ethereumtv.co/communities/4seas",
+    "note": "ShanHaiWoo 山海坞 is a 4Seas pop-up village",
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "number": 18,
+   "slug": "shakapit",
+   "name": "The Shaka P.I.T.",
+   "url": "https://shakapit.com",
+   "manifest": "https://shakapit.com/pit.json",
+   "event": "the bard's own stage",
+   "status": "live",
+   "sessions": 22,
+   "consent": "consent-first · consent@publicinform.com",
+   "ethereum_tv": {
+    "kind": "exact",
+    "speakers": [
+     "https://ethereumtv.co/speakers/shaka-lei-kaumaka"
+    ],
+    "checked": "2026-12-21"
+   }
+  }
+ ],
+ "not_for_ethereum_tv": [
+  {
+   "youtube": "TwjAIJXFqoY",
+   "title": "Grok Rock creation",
+   "why": "music-making video, not an Ethereum talk"
+  },
+  {
+   "youtube": "HM3YRzbVekY",
+   "title": "LancerAI project for Devfolio (2021)",
+   "why": "not Ethereum-specific"
+  },
+  {
+   "what": "LIVE PIT · ʻohana radio (live.zuchiangmai.app)",
+   "why": "a radio stream, not a talk archive — linked from the page, not a drop row"
+  }
+ ],
+ "corrections_suggested": [
+  {
+   "talk": "https://ethereumtv.co/talks/ethchiangmai-future-summit-2026-full-day",
+   "correction": "Ethereum TV files this 2026 recording under 'ETHChiangmai 2025' — suggested correction: edition 2026"
+  },
+  {
+   "talk": "https://ethereumtv.co/talks/ethchiangmai-2026-hackathon-top-demo-presentations",
+   "correction": "filed under 'ETHChiangmai 2025' on Ethereum TV — suggested correction: edition 2026"
+  },
+  {
+   "talk": "https://ethereumtv.co/talks/together-tuesday-cypherpunk-assembly-chiang-mai",
+   "correction": "filed under 'ETHChiangmai 2025' on Ethereum TV — suggested correction: edition 2026"
+  }
+ ]
+}

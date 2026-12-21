@@ -29,7 +29,17 @@
       "location": "Healdsburg, California",
       "dates": "2026 (28 days)",
       "tagline": "The genesis pit — 149 sessions, 122 hours, 138 synced transcripts",
-      "status": "live"
+      "status": "live",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/edge-city",
+        "events": [
+          "https://ethereumtv.co/events/edge-esmeralda-2025",
+          "https://ethereumtv.co/events/edge-esmeralda-2024"
+        ],
+        "note": "the pit holds the 2026 edition; Ethereum TV lists 2024 and 2025 so far",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "osopit",
@@ -47,7 +57,14 @@
       "tagline": "The ancestor — where the pit first got its name (Most Creative Use of ENS) · Play IT Together → Public Information Transmission",
       "status": "live",
       "note": "The Delhi ancestor came home 2026-09-23: all four original repositories preserved with full git history inside the pit at osopit.com/delhi/ (the Ancestor's Room — cradle snapshot, platform bundle, ENS contracts bundle, org-site bundle, original artwork). Forked from github.com/opensource-orchestra/osopit; cradle at github.com/grmkris/eth-global-new-delhi-2025-opensource-orchestra; laurel ethglobal.com/showcase/opensource-orchestra-y1egw. Restoration doc lives on at publicinform.com/osopit/. Mirror: shakaleikaumaka.github.io/osopit/ → osopit.com.",
-      "manifest": "https://osopit.com/pit.json"
+      "manifest": "https://osopit.com/pit.json",
+      "ethereum_tv": {
+        "kind": "exact",
+        "events": [
+          "https://ethereumtv.co/events/ethglobal-new-delhi"
+        ],
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "zuitzpit",
@@ -65,7 +82,13 @@
       "dates": "May 2025",
       "tagline": "700 years of Swiss democracy, transmitted — the first fork",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/zuitzpit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/zuitzpit/pit.json",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/zuzalu",
+        "note": "Zuitzerland is a Zuzalu-lineage residency",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "praguepit",
@@ -83,7 +106,14 @@
       "dates": "2026",
       "tagline": "One stage, one camera, one bard — 30 sessions, 28 transcripts, 14.7 hours",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/praguepit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/praguepit/pit.json",
+      "ethereum_tv": {
+        "kind": "exact",
+        "events": [
+          "https://ethereumtv.co/events/ethprague-2026"
+        ],
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "zuberlinpit",
@@ -101,7 +131,13 @@
       "dates": "2025",
       "tagline": "Zu + Ber(lin) + pit — 14 sessions, 13 transcripts, 50.6 hours, one legendary squirrel",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/zuberlinpit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/zuberlinpit/pit.json",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/zuzalu",
+        "note": "ZuBerlin is a Zuzalu-lineage village",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "4seaspit",
@@ -119,7 +155,19 @@
       "dates": "Dec 8, 2025 – Feb 3, 2026",
       "tagline": "Lanterns over the moat — 29 sessions, 28 transcripts, 50.7 hours",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/4seaspit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/4seaspit/pit.json",
+      "ethereum_tv": {
+        "kind": "exact",
+        "community": "https://ethereumtv.co/communities/ethchiangmai",
+        "events": [
+          "https://ethereumtv.co/events/ethchiangmai-2026"
+        ],
+        "also": [
+          "https://ethereumtv.co/communities/4seas"
+        ],
+        "note": "the ETHChiangmai × 4Seas sessions are 4Seas's own; the pit links to their source Drive and so does this bridge — nothing of theirs is re-posted by us",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "kaspit",
@@ -137,7 +185,13 @@
       "dates": "2025",
       "tagline": "Two weeks on the Aegean — 12 sessions, 12 transcripts, 11.3 hours, one sea turtle 🐢",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/kaspit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/kaspit/pit.json",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/zuzalu",
+        "note": "ZuKas 2025 is a Zuzalu-lineage village",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "shellpit",
@@ -160,7 +214,12 @@
       "dates": "2026-07 (build season)",
       "tagline": "How a village actually gets built, weld by weld — Machine Guidance window + living consent ledger",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/shellpit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/shellpit/pit.json",
+      "ethereum_tv": {
+        "kind": "none",
+        "note": "Terrible Turtle Camp · Burning Man 2026 — not an Ethereum event page on Ethereum TV",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "pitlip",
@@ -173,7 +232,11 @@
       "event": "Leave It Prettier — Shaka × Timour podcast",
       "tagline": "Every conversation an imprint, every episode a kiss to the public good",
       "status": "declared",
-      "story": "https://pitlip.com"
+      "story": "https://pitlip.com",
+      "ethereum_tv": {
+        "kind": "none",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "tauruspit",
@@ -189,7 +252,11 @@
       "event": "The pit that remembers the machines who remember — also the Taurus teaching academy",
       "tagline": "The machines get a pit of their own, and they will keep it well",
       "status": "declared",
-      "story": "https://tauruspit.com"
+      "story": "https://tauruspit.com",
+      "ethereum_tv": {
+        "kind": "none",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "eefpit",
@@ -202,7 +269,13 @@
       "event": "EF Ecosystem Friends — dedicated to Siri",
       "tagline": "The ʻohana of ecosystem builders gets its microphone",
       "status": "declared",
-      "story": "https://eefpit.com"
+      "story": "https://eefpit.com",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/ethereum-foundation",
+        "note": "EF Ecosystem Friends podcast · declared pit",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "infinitepit",
@@ -215,7 +288,13 @@
       "event": "Twin of theinfinitegard.org",
       "tagline": "The garden that never stops blooming, transmitted petal by petal",
       "status": "declared",
-      "story": "https://infinitepit.com"
+      "story": "https://infinitepit.com",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/ethereum-foundation",
+        "note": "twin of the Infinite Garden · declared pit",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "ohanapit",
@@ -228,7 +307,11 @@
       "event": "The family's own front door",
       "tagline": "Nobody gets left behind — and no signal gets forgotten",
       "status": "declared",
-      "story": "https://ohanapit.com"
+      "story": "https://ohanapit.com",
+      "ethereum_tv": {
+        "kind": "none",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "devconpit",
@@ -243,7 +326,18 @@
       "dates": "Nov 3–6, 2026 (declared)",
       "tagline": "The main stage — the pit of all kinds at the family's grand gathering",
       "status": "declared",
-      "story": "https://devconpit.com"
+      "story": "https://devconpit.com",
+      "ethereum_tv": {
+        "kind": "exact",
+        "events": [
+          "https://ethereumtv.co/events/devcon-8-india"
+        ],
+        "talks": [
+          "https://ethereumtv.co/talks/future-music-culture-free"
+        ],
+        "community": "https://ethereumtv.co/communities/ethereum-foundation",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "vitpit",
@@ -262,7 +356,14 @@
       "dates": "ongoing",
       "tagline": "The consent-first pit that asks Vitalik first",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/vitpit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/vitpit/pit.json",
+      "ethereum_tv": {
+        "kind": "exact",
+        "speakers": [
+          "https://ethereumtv.co/speakers/vitalik-buterin"
+        ],
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "patagoniapit",
@@ -281,7 +382,13 @@
       "dates": "Oct 18 – Nov 15, 2025",
       "tagline": "Four weeks on the lake — 89 sessions, 89 transcripts, 90.1 hours",
       "status": "live",
-      "manifest": "https://shakaleikaumaka.github.io/patagoniapit/pit.json"
+      "manifest": "https://shakaleikaumaka.github.io/patagoniapit/pit.json",
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/edge-city",
+        "note": "Edge City Patagonia 2025 — the community is on Ethereum TV, this edition's event page is not yet",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "shanhaiwoopit",
@@ -299,7 +406,13 @@
       "tagline": "Mountain meets sea — the Shanghai village, transmitted · 14 sessions · 21.7 hours",
       "status": "live",
       "note": "Forked with aloha from The VitPit under Shaka's 2026-09-23 pit-for-everything order ('the opening and closing ceremony — a pit for all of it'). 4 cross-exhibit sessions via The VitPit 🌺 · gallery · documents · lore · wave-2 StreamYard vault rescues incoming 🛬 · transcripts queued 🌱",
-      "hours": 21.7
+      "hours": 21.7,
+      "ethereum_tv": {
+        "kind": "nearest",
+        "community": "https://ethereumtv.co/communities/4seas",
+        "note": "ShanHaiWoo 山海坞 is a 4Seas pop-up village",
+        "checked": "2026-12-21"
+      }
     },
     {
       "slug": "shakapit",
@@ -319,8 +432,21 @@
       "tagline": "the bard's own personal P.I.T. — every jam a gift, every gift a transmission",
       "status": "live",
       "manifest": "https://shakapit.com/pit.json",
-      "note": "Forked with aloha from The VitPit under Shaka's 2026-09-23 pit-for-everything order ('We need a Shaka pit... Pumping into it.'). The door page is preserved at /door/. Wave 1: 4 sessions from the bard's own tape (Zuzalu Library first take · Todo Es Posible · Where Does the Impact Drift? live at IERR Iceland 2026 · Turkey Uke) · wave 2 declared: 25 jams landing from the StreamYard vault rescue 🛬 · transcripts queued 🌱"
+      "note": "Forked with aloha from The VitPit under Shaka's 2026-09-23 pit-for-everything order ('We need a Shaka pit... Pumping into it.'). The door page is preserved at /door/. Wave 1: 4 sessions from the bard's own tape (Zuzalu Library first take · Todo Es Posible · Where Does the Impact Drift? live at IERR Iceland 2026 · Turkey Uke) · wave 2 declared: 25 jams landing from the StreamYard vault rescue 🛬 · transcripts queued 🌱",
+      "ethereum_tv": {
+        "kind": "exact",
+        "speakers": [
+          "https://ethereumtv.co/speakers/shaka-lei-kaumaka"
+        ],
+        "checked": "2026-12-21"
+      }
     }
   ],
-  "generated": "2026-09-23T04:50:00Z"
+  "generated": "2026-09-23T04:50:00Z",
+  "ethereum_tv": {
+    "drop": "https://publicinform.com/ethereum/",
+    "drop_json": "https://publicinform.com/ethereum/drop.json",
+    "note": "Ethereum TV (ethereumtv.co) is a third-party searchable archive of Ethereum talks, not ours. Each pit carries an ethereum_tv bridge: exact = its own event/community/speaker page there; nearest = the closest community in their map; none = nothing there yet. Checked 2026-12-21.",
+    "their_contact": "hello@ethereumtv.co"
+  }
 }

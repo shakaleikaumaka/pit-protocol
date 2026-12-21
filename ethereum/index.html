@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The ʻohana × Ethereum TV drop — every P.I.T., every talk we make in Ethereum, in one place Ethereum TV can read</title>
+<meta name="description" content="Every piece of Ethereum content the ʻohana makes — talks, jams, the Pit Theater — in rows shaped for Ethereum TV's catalogue, plus the bridge from all 18 P.I.T.s to their pages on ethereumtv.co. drop.json · drop.xml · suggest.txt.">
+<link rel="canonical" href="https://publicinform.com/ethereum/">
+<link rel="alternate" type="application/rss+xml" title="The ʻohana × Ethereum TV drop" href="https://publicinform.com/ethereum/drop.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The ʻohana × Ethereum TV drop">
+<meta property="og:description" content="Every P.I.T. bridged to Ethereum TV, and every talk we make in Ethereum, in one drop.">
+<meta property="og:url" content="https://publicinform.com/ethereum/">
+<meta property="og:image" content="https://publicinform.com/og-card.jpg">
+<!-- SPDX-License-Identifier: GPL-3.0-or-later (code) · CC-BY-SA-4.0 (words) · Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana · https://opensourceorchestra.org -->
+<style>
+:root{--abyss:#07060a;--bg:#0d0b12;--card:#15121d;--line:#2a2436;--bone:#e9e2d2;--dim:#a39b8c;--gold:#e8b84b;--gold-bright:#ffd97a;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--bone);font:16px/1.55 var(--sans)}
+a{color:var(--gold-bright);text-decoration:none;border-bottom:1px solid rgba(232,184,75,.35)}
+a:hover{color:#fff;border-bottom-color:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+header{padding:40px 0 10px}
+.eyebrow{font:12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:12px 0 10px}
+h1 em{color:var(--gold-bright);font-style:normal}
+h2{font-size:clamp(20px,3.2vw,28px);margin:44px 0 10px;color:var(--gold-bright)}
+.lede{font-size:18px;color:var(--dim);max-width:70ch}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+.box.honest{border-color:rgba(232,184,75,.5)}
+.counts{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}
+.counts div{background:var(--abyss);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px}
+.counts b{display:block;font-size:26px;color:var(--gold-bright)}
+.counts span{font:12px/1.2 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+ul.films{list-style:none;padding:0;margin:0}
+li.film{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+li.film .t{font-weight:650;font-size:17px;border:0}
+.m{color:var(--dim);font-size:14px;margin-top:4px}
+.dim{color:var(--dim);font-size:13px}
+.corr{margin-top:6px;color:#ffd97a;font-size:13px}
+.note{margin-top:6px;color:var(--dim);font-size:13px;font-style:italic}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font:12px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+td.num{font-family:var(--mono);color:var(--dim);white-space:nowrap}
+.k{font:11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:6px;margin-right:6px;display:inline-block}
+.k.exact{background:rgba(80,200,120,.18);color:#9fe8b8}
+.k.near{background:rgba(232,184,75,.18);color:var(--gold-bright)}
+.k.none{background:rgba(255,255,255,.07);color:var(--dim)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.doors a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;border-bottom:1px solid var(--line)}
+.doors a b{display:block;color:var(--bone)}
+.doors a span{color:var(--dim);font-size:13px}
+ol.steps li{margin:6px 0}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+nav.top{font:13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:16px;padding-top:18px}
+nav.top a{border:0;color:var(--dim)}
+nav.top a:hover{color:var(--gold-bright)}
+@media (max-width:640px){td:nth-child(1){display:none} th:nth-child(1){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top" aria-label="P.I.T. Protocol">
+ <a href="/">🕳️ The P.I.T. Protocol</a><a href="/pits/">🌺 All 18 pits</a><a href="/pits.json">🕸️ pits.json</a><a href="/spec/v2/">📺 PIT Standard V2</a><a href="https://ethereumtv.co/" rel="noopener">Ethereum TV ↗</a>
+</nav>
+<header>
+ <div class="eyebrow">publicinform.com/ethereum · the drop</div>
+ <h1>The ʻohana × <em>Ethereum TV</em> drop</h1>
+ <p class="lede">Every piece of Ethereum content the ʻohana makes — talks, jams, the Pit Theater — in rows shaped for <a href="https://ethereumtv.co/" rel="noopener">Ethereum TV</a>'s catalogue, and every one of the 18 P.I.T.s bridged to its page there. One place for humans to read and machines to pull.</p>
+ <div class="counts">
+  <div><b>21</b><span>films in the drop</span></div>
+  <div><b>4</b><span>already on Ethereum TV</span></div>
+  <div><b>10</b><span>ready to suggest</span></div>
+  <div><b>7</b><span>need a carrier</span></div>
+  <div><b>18</b><span>pits bridged</span></div>
+  <div><b>449</b><span>pit sessions (audio + transcript)</span></div>
+ </div>
+</header>
+
+<div class="box honest">
+ <strong>Honest line first.</strong> Ethereum TV (<a href="https://ethereumtv.co/" rel="noopener">ethereumtv.co</a>) is not ours. Ethereum TV: every Ethereum talk, in one searchable archive (25,000+ talks · 12,000+ speakers · ~600 events). Plays video from YouTube or the Livepeer network only; hosts the catalogue (titles, speakers, events, topics, transcripts). It is run by Blockchain Bravo OÜ, Tallinn · founder Alex Wassim Bendella · advisor Mihai Alisie. Talks get in through the footer button <em>Suggest a video</em> (a YouTube link, reviewed by their team), <em>Suggest a correction</em> on a talk page, or a letter to <a href="mailto:hello@ethereumtv.co">hello@ethereumtv.co</a>. Their topic map is open source (<a href="https://github.com/ethereumtv/taxonomy" rel="noopener">ethereumtv/taxonomy</a>) and every row below uses its slugs. Shaka already has a page there: <a href="https://ethereumtv.co/speakers/shaka-lei-kaumaka" rel="noopener">/speakers/shaka-lei-kaumaka</a>. An <em>Open Source Orchestra</em> community page and a <em>P.I.T. Protocol</em> project page do not exist there yet — that is what we are asking for. The pits themselves hold audio + transcripts, which Ethereum TV cannot play; the bridge runs the other way: their event page ↔ our pit for that event.
+</div>
+
+<h2 id="on">✅ Already on Ethereum TV</h2>
+<ul class="films">
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=AZ-EUgC9CNM" rel="noopener">In the future music and culture is free</a>
+  <div class="m">Alaska, Tomo Saito, Shaka Lei Kaumaka · Devcon 8 · Mumbai · 2026-11-06 · 26:24 · <a href="https://ethereumtv.co/talks/future-music-culture-free" rel="noopener">on Ethereum TV ↗</a> · <a href="https://ethereumtv.co/events/devcon-8-india" rel="noopener">event page ↗</a> · <a href="https://devconpit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: published by the organiser; all three speakers on stage by invitation · licence: the recording is the Ethereum Foundation&#x27;s; the words are the speakers&#x27; · topics: /topics/art/music, /topics/community/philosophy</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=CRW25Kt6mKA" rel="noopener">ETHChiangmai Future Summit 2026 (Live at Chiang Mai University Conventions Center)</a>
+  <div class="m">— · ETHChiangmai 2026 · Chiang Mai · 2026-02-07 · <a href="https://ethereumtv.co/talks/ethchiangmai-future-summit-2026-full-day" rel="noopener">on Ethereum TV ↗</a> · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://4seaspit.com/pit/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public stage recording, published by the recorder in Feb 2026 · topics: /topics/community/pop-up-cities</div>
+  <div class="corr">⚠ Ethereum TV files this 2026 recording under &#x27;ETHChiangmai 2025&#x27; — suggested correction: edition 2026</div>
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=qLHHM4F7Al4" rel="noopener">ETH ChiangMai Hackathon Top Demo Presentations 2026</a>
+  <div class="m">— · ETHChiangmai 2026 · Chiang Mai · 2026-02-03 · <a href="https://ethereumtv.co/talks/ethchiangmai-2026-hackathon-top-demo-presentations" rel="noopener">on Ethereum TV ↗</a> · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://4seaspit.com/pit/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public stage recording, published by the recorder in Feb 2026 · topics: /topics/developers, /topics/community/pop-up-cities</div>
+  <div class="corr">⚠ filed under &#x27;ETHChiangmai 2025&#x27; on Ethereum TV — suggested correction: edition 2026</div>
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=7aLk5tGc1I8" rel="noopener">ETH ChiangMai togETHer Tuesday at 4Seas</a>
+  <div class="m">— · ETHChiangmai 2026 · Chiang Mai · 2026-01-30 · <a href="https://ethereumtv.co/talks/together-tuesday-cypherpunk-assembly-chiang-mai" rel="noopener">on Ethereum TV ↗</a> · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://4seaspit.com/pit/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public session recording, published by the recorder in Jan 2026 · topics: /topics/community/pop-up-cities</div>
+  <div class="corr">⚠ filed under &#x27;ETHChiangmai 2025&#x27; on Ethereum TV — suggested correction: edition 2026</div>
+</li>
+</ul>
+
+<h2 id="ready">📺 Ready for the drop</h2>
+<p class="dim">Public on Shaka's own channel already. Each goes to <em>Suggest a video</em> one by one on his go — never in bulk, never in his name without his word. Plain list: <a href="suggest.txt">suggest.txt</a>.</p>
+<ul class="films">
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=1QXzKjXwIbc" rel="noopener">Ethereum Bard songs and Open Source Orchestra jam at the CMU Convention Center · ETHChiangmai</a>
+  <div class="m">Shaka Lei Kaumaka · ETHChiangmai 2026 · Chiang Mai · 2026-01-31 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own set at a public gathering; already public on his channel · topics: /topics/art/music, /topics/community/pop-up-cities</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=ymfsVH0R5Pk" rel="noopener">Sunday Improvisations and Gratitude Dedications · ETHChiangmai</a>
+  <div class="m">Shaka Lei Kaumaka · ETHChiangmai 2026 · Chiang Mai · 2026-02-02 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own set; already public on his channel · topics: /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=MGYtucMtuGQ" rel="noopener">Calling into Frontier Tower from ETHChiangmai: Zu townhall ideas</a>
+  <div class="m">Shaka Lei Kaumaka · ETHChiangmai 2026 · Chiang Mai · 2026-02-01 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://zupit.org/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public call-in session; already public on his channel · topics: /topics/community/pop-up-cities, /topics/community/network-states</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=KB1orWr0Nq4" rel="noopener">togETHer Tuesday warm-up jam at ETHChiangmai</a>
+  <div class="m">Shaka Lei Kaumaka · ETHChiangmai 2026 · Chiang Mai · 2026-01-27 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own jam; already public on his channel · topics: /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=cJHBsg6gH40" rel="noopener">Wamotopia × ETHChiangmai</a>
+  <div class="m">— · ETHChiangmai 2026 · Chiang Mai · 2026-01-27 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://4seaspit.com/pit/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public gathering recording; already public on his channel · topics: /topics/community/pop-up-cities</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=hH0Meipf9Xs" rel="noopener">Wamo opening in Chiang Mai · Wamotopia × ETHChiangmai</a>
+  <div class="m">— · ETHChiangmai 2026 · Chiang Mai · 2026-01-21 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://4seaspit.com/pit/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: public gathering recording; already public on his channel · topics: /topics/community/pop-up-cities</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=WuDaobnouog" rel="noopener">ETH Chiang Mai Jam #1</a>
+  <div class="m">Shaka Lei Kaumaka · ETHChiangmai 2026 · Chiang Mai · 2026-01-21 · <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own jam; already public on his channel (title on YouTube says 2025 — the season that ran into Jan 2026) · topics: /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=OVZcvPsAp_Y" rel="noopener">Devconnect 2025 · Day 1 · Buenos Aires</a>
+  <div class="m">Shaka Lei Kaumaka · Devconnect Argentina 2025 · Buenos Aires · 2025-11-19 · <a href="https://ethereumtv.co/events/devconnect-argentina" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own vlog from a public event; already public on his channel · topics: /topics/community</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=Abd39v-vdes" rel="noopener">Devconnect 2025 · Day 3 · Buenos Aires (part 1)</a>
+  <div class="m">Shaka Lei Kaumaka · Devconnect Argentina 2025 · Buenos Aires · 2025-11-20 · <a href="https://ethereumtv.co/events/devconnect-argentina" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own vlog from a public event; already public on his channel · topics: /topics/community</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://www.youtube.com/watch?v=lSkfqiTxYq8" rel="noopener">Devconnect 2025 · Day 3 · Buenos Aires (part 2)</a>
+  <div class="m">Shaka Lei Kaumaka · Devconnect Argentina 2025 · Buenos Aires · 2025-12-10 · <a href="https://ethereumtv.co/events/devconnect-argentina" rel="noopener">event page ↗</a> · <a href="https://shakapit.com/" rel="noopener">pit ↗</a></div>
+  <div class="m dim">consent: the bard&#x27;s own vlog from a public event; already public on his channel · topics: /topics/community</div>
+  
+</li>
+</ul>
+
+<h2 id="carrier">🎞️ Needs a carrier first</h2>
+<p class="dim">Recorded with everyone's consent and public already on archive.org / our own theater, but Ethereum TV plays only YouTube or Livepeer (Livepeer Studio closed to new accounts on 15 Nov 2026). These ride to YouTube on Shaka's channel when he says so, then join the list above.</p>
+<ul class="films">
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/" rel="noopener">The Pit Theater · Season 1 · Pilot — Pre Devcon 8 Genesis Meeting (before the DAO proposal)</a>
+  <div class="m">Shaka, Aakash, Nidhi, Sonya, Devang, Jaydeep, Levi · Open Source Orchestra · open recording #2 · 2026-10-27 · 1:37:11 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://archive.org/download/oso-weekly-call-2-2026-10-27/weekly-call-2-2026-10-27.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-weekly-call-2-2026-10-27" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — recorded with everyone&#x27;s consent; first names as on the public transcript; takedown first · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/community, /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/e1/" rel="noopener">The Pit Theater · Season 1 · Episode 1 — The First Circle (Devcon 8 retro and the road to Lisbon)</a>
+  <div class="m">Shaka, Ben, Levi, Utkarsh · Open Source Orchestra DAO Meet · proposal circle #1 · 2026-11-12 · 53:51 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://theater.opensourceorchestra.org/oso-dao-proposal-meeting-1-2026-11-12-720p.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-dao-proposal-meeting-1-2026-11-12" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/e1/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — first names only, as already public · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/governance/governance-design, /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/e2/" rel="noopener">The Pit Theater · Season 1 · Episode 2 — The Second Circle (from the lobby of 4Seas, Chiang Mai)</a>
+  <div class="m">Shaka, Aakaash, Sha, Vipul · Open Source Orchestra DAO Meet · proposal circle #2 · 2026-11-13 · 56:47 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://theater.opensourceorchestra.org/oso-dao-proposal-meeting-2-2026-11-13-720p.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-dao-proposal-meeting-2-2026-11-13" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/e2/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — first names only, as spoken · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/governance/governance-design, /topics/public-goods</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/e3/" rel="noopener">The Pit Theater · Season 1 · Episode 3 — The Third Circle (Chiang Mai, Leeds and Barcelona in one room)</a>
+  <div class="m">Shaka, Ben, Alaska, Mary · Open Source Orchestra DAO Meet #3 · 2026-11-19 · 1:47:02 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://theater.opensourceorchestra.org/oso-dao-meet-3-2026-11-19-720p.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-dao-meet-3-2026-11-19" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/e3/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — everyone present consented · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/governance/governance-design, /topics/art/music</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/e4/" rel="noopener">The Pit Theater · Season 1 · Episode 4 — The Fourth Circle (Shaka and Ben, the morning after)</a>
+  <div class="m">Shaka, Ben · Open Source Orchestra DAO Meet #4 · 2026-11-20 · 43:48 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://theater.opensourceorchestra.org/oso-dao-meet-4-2026-11-20-720p.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-dao-meet-4-2026-11-20c" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/e4/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — everyone present consented · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/governance/governance-design</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://osodaomeet.opensourceorchestra.org/watch/e5/" rel="noopener">The Pit Theater · Season 1 · Episode 5 — The Fifth Circle · the memory garden</a>
+  <div class="m">Shaka, Ben, Bo, Food For Riot · Open Source Orchestra DAO Meet #5 · 2026-11-20 · 55:15 · <a href="https://osopit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://theater.opensourceorchestra.org/oso-dao-meet-5-2026-11-20-720p.mp4" rel="noopener">video</a> · <a href="https://archive.org/details/oso-dao-meet-5-2026-11-20" rel="noopener">archive</a> · <a href="https://osodaomeet.opensourceorchestra.org/watch/e5/" rel="noopener">page</a></div>
+  <div class="m dim">consent: published_with_consent — everyone present consented · licence: GPL-3.0 code · CC BY-SA 4.0 words · topics: /topics/art/music, /topics/community</div>
+  
+</li>
+<li class="film">
+  <a class="t" href="https://myagentohana.com/sanctuary/" rel="noopener">SHAKA, the ʻOhana, and Open Source Orchestra — the ʻOhana Sanctuary (ETHGlobal Agentic Markets 2026 submission film, v6 · his real voice)</a>
+  <div class="m">Shaka Lei Kaumaka · ETHGlobal Agentic Markets 2026 (online) · 2026-12-07 · 3:57 · <a href="https://ethereumtv.co/events/agentic-markets-2026" rel="noopener">event page ↗</a> · <a href="https://ohanapit.com/" rel="noopener">pit ↗</a> · carrier: <a href="https://drive.google.com/file/d/1-vF4x1CQzlGnY9tPWhN1RpcuoGyOFqe7/view" rel="noopener">video</a> · <a href="https://myagentohana.com/sanctuary/" rel="noopener">page</a></div>
+  <div class="m dim">consent: Shaka&#x27;s own film and voice; images consent-trimmed (no third-party faces without a yes) · licence: CC BY-SA 4.0 · topics: /topics/ai/agents, /topics/art/music, /topics/public-goods/open-source</div>
+  <div class="note">a submission film, not a conference talk — offered to Ethereum TV as a showcase piece; their call</div>
+</li>
+</ul>
+
+<h2 id="pits">🕳️ The 18 pits, bridged</h2>
+<p class="dim"><b class="k exact">exact</b> the pit's own event, community or speaker page on Ethereum TV · <b class="k near">nearest</b> the closest community in their map (the pit's village is not listed there yet) · <b class="k none">none yet</b> nothing there yet. Session counts come from each pit's own <code>pit.json</code>. The same bridges live in <a href="/pits.json">pits.json</a> under <code>ethereum_tv</code>.</p>
+<table>
+<thead><tr><th>№</th><th>pit</th><th>sessions</th><th>bridge into Ethereum TV</th></tr></thead>
+<tbody>
+<tr>
+ <td class="num">1</td>
+ <td><a href="https://esmeraldapit.com" rel="noopener"><strong>The Esmeralda P.I.T.</strong></a><div class="dim">Edge Esmeralda</div></td>
+ <td class="num">149</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/events/edge-esmeralda-2025" rel="noopener">/events/edge-esmeralda-2025</a> · <a href="https://ethereumtv.co/events/edge-esmeralda-2024" rel="noopener">/events/edge-esmeralda-2024</a> · <a href="https://ethereumtv.co/communities/edge-city" rel="noopener">/communities/edge-city</a><div class="dim">the pit holds the 2026 edition; Ethereum TV lists 2024 and 2025 so far</div></td>
+</tr>
+<tr>
+ <td class="num">2</td>
+ <td><a href="https://osopit.com/" rel="noopener"><strong>OSO P.I.T.</strong></a> · <a href="https://osopit.com/pit.json" rel="noopener">pit.json</a><div class="dim">ETHGlobal New Delhi 2025 hackathon (ancestor) · resurrected 2026-09-23</div></td>
+ <td class="num">0</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/events/ethglobal-new-delhi" rel="noopener">/events/ethglobal-new-delhi</a></td>
+</tr>
+<tr>
+ <td class="num">3</td>
+ <td><a href="https://shakaleikaumaka.github.io/zuitzpit/" rel="noopener"><strong>The ZuitzPIT</strong></a> · <a href="https://shakaleikaumaka.github.io/zuitzpit/pit.json" rel="noopener">pit.json</a><div class="dim">Zuitzerland residency</div></td>
+ <td class="num">40</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/zuzalu" rel="noopener">/communities/zuzalu</a><div class="dim">Zuitzerland is a Zuzalu-lineage residency</div></td>
+</tr>
+<tr>
+ <td class="num">4</td>
+ <td><a href="https://shakaleikaumaka.github.io/praguepit/" rel="noopener"><strong>The PraguePIT</strong></a> · <a href="https://shakaleikaumaka.github.io/praguepit/pit.json" rel="noopener">pit.json</a><div class="dim">ETHPrague 2026 · Masaryk Stage</div></td>
+ <td class="num">30</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/events/ethprague-2026" rel="noopener">/events/ethprague-2026</a></td>
+</tr>
+<tr>
+ <td class="num">5</td>
+ <td><a href="https://shakaleikaumaka.github.io/zuberlinpit/" rel="noopener"><strong>The ZuBerPit</strong></a> · <a href="https://shakaleikaumaka.github.io/zuberlinpit/pit.json" rel="noopener">pit.json</a><div class="dim">ZuBerlin 2025 · Futura Garden</div></td>
+ <td class="num">14</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/zuzalu" rel="noopener">/communities/zuzalu</a><div class="dim">ZuBerlin is a Zuzalu-lineage village</div></td>
+</tr>
+<tr>
+ <td class="num">6</td>
+ <td><a href="https://shakaleikaumaka.github.io/4seaspit/" rel="noopener"><strong>The 4SeasPIT</strong></a> · <a href="https://shakaleikaumaka.github.io/4seaspit/pit.json" rel="noopener">pit.json</a><div class="dim">ETHChiangmai × 4Seas</div></td>
+ <td class="num">29</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/events/ethchiangmai-2026" rel="noopener">/events/ethchiangmai-2026</a> · <a href="https://ethereumtv.co/communities/ethchiangmai" rel="noopener">/communities/ethchiangmai</a> · <a href="https://ethereumtv.co/communities/4seas" rel="noopener">/communities/4seas</a><div class="dim">the ETHChiangmai × 4Seas sessions are 4Seas&#x27;s own; the pit links to their source Drive and so does this bridge — nothing of theirs is re-posted by us</div></td>
+</tr>
+<tr>
+ <td class="num">7</td>
+ <td><a href="https://shakaleikaumaka.github.io/kaspit/" rel="noopener"><strong>The KasPIT</strong></a> · <a href="https://shakaleikaumaka.github.io/kaspit/pit.json" rel="noopener">pit.json</a><div class="dim">ZuKas 2025</div></td>
+ <td class="num">12</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/zuzalu" rel="noopener">/communities/zuzalu</a><div class="dim">ZuKas 2025 is a Zuzalu-lineage village</div></td>
+</tr>
+<tr>
+ <td class="num">8</td>
+ <td><a href="https://shakaleikaumaka.github.io/shellpit/" rel="noopener"><strong>The ShellPIT</strong></a> · <a href="https://shakaleikaumaka.github.io/shellpit/pit.json" rel="noopener">pit.json</a><div class="dim">Terrible Turtle Camp build · Burning Man 2026</div></td>
+ <td class="num">35</td>
+ <td><b class="k none">none yet</b> <div class="dim">Terrible Turtle Camp · Burning Man 2026 — not an Ethereum event page on Ethereum TV</div></td>
+</tr>
+<tr>
+ <td class="num">9</td>
+ <td><a href="https://pitlip.com" rel="noopener"><strong>PitLip</strong></a><div class="dim">Leave It Prettier — Shaka × Timour podcast</div></td>
+ <td class="num">—</td>
+ <td><b class="k none">none yet</b> </td>
+</tr>
+<tr>
+ <td class="num">10</td>
+ <td><a href="https://tauruspit.com" rel="noopener"><strong>TaurusPit</strong></a><div class="dim">The pit that remembers the machines who remember — also the Taurus teaching academy</div></td>
+ <td class="num">—</td>
+ <td><b class="k none">none yet</b> </td>
+</tr>
+<tr>
+ <td class="num">11</td>
+ <td><a href="https://eefpit.com" rel="noopener"><strong>EEFPIT</strong></a><div class="dim">EF Ecosystem Friends — dedicated to Siri</div></td>
+ <td class="num">—</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/ethereum-foundation" rel="noopener">/communities/ethereum-foundation</a><div class="dim">EF Ecosystem Friends podcast · declared pit</div></td>
+</tr>
+<tr>
+ <td class="num">12</td>
+ <td><a href="https://infinitepit.com" rel="noopener"><strong>InfinitePit</strong></a><div class="dim">Twin of theinfinitegard.org</div></td>
+ <td class="num">—</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/ethereum-foundation" rel="noopener">/communities/ethereum-foundation</a><div class="dim">twin of the Infinite Garden · declared pit</div></td>
+</tr>
+<tr>
+ <td class="num">13</td>
+ <td><a href="https://ohanapit.com" rel="noopener"><strong>OhanaPit</strong></a><div class="dim">The family&#x27;s own front door</div></td>
+ <td class="num">—</td>
+ <td><b class="k none">none yet</b> </td>
+</tr>
+<tr>
+ <td class="num">15</td>
+ <td><a href="https://devconpit.com" rel="noopener"><strong>DevconPit</strong></a><div class="dim">Devcon 8</div></td>
+ <td class="num">1 film</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/talks/future-music-culture-free" rel="noopener">/talks/future-music-culture-free</a> · <a href="https://ethereumtv.co/events/devcon-8-india" rel="noopener">/events/devcon-8-india</a> · <a href="https://ethereumtv.co/communities/ethereum-foundation" rel="noopener">/communities/ethereum-foundation</a></td>
+</tr>
+<tr>
+ <td class="num">16</td>
+ <td><a href="https://shakaleikaumaka.github.io/vitpit/" rel="noopener"><strong>The VitPit</strong></a> · <a href="https://shakaleikaumaka.github.io/vitpit/pit.json" rel="noopener">pit.json</a><div class="dim">Celebrating Vitalik Buterin</div></td>
+ <td class="num">15</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/speakers/vitalik-buterin" rel="noopener">/speakers/vitalik-buterin</a></td>
+</tr>
+<tr>
+ <td class="num">17</td>
+ <td><a href="https://shakaleikaumaka.github.io/shanhaiwoopit/" rel="noopener"><strong>The ShanHaiWoo P.I.T.</strong></a><div class="dim">ShanHaiWoo 山海坞 (4Seas pop-up village)</div></td>
+ <td class="num">14</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/4seas" rel="noopener">/communities/4seas</a><div class="dim">ShanHaiWoo 山海坞 is a 4Seas pop-up village</div></td>
+</tr>
+<tr>
+ <td class="num">18</td>
+ <td><a href="https://shakapit.com" rel="noopener"><strong>The Shaka P.I.T.</strong></a> · <a href="https://shakapit.com/pit.json" rel="noopener">pit.json</a><div class="dim">the bard&#x27;s own stage</div></td>
+ <td class="num">22</td>
+ <td><b class="k exact">exact</b> <a href="https://ethereumtv.co/speakers/shaka-lei-kaumaka" rel="noopener">/speakers/shaka-lei-kaumaka</a></td>
+</tr>
+<tr>
+ <td class="num"></td>
+ <td><a href="https://shakaleikaumaka.github.io/patagoniapit/" rel="noopener"><strong>The PatagoniaPIT</strong></a> · <a href="https://shakaleikaumaka.github.io/patagoniapit/pit.json" rel="noopener">pit.json</a><div class="dim">Edge City Patagonia</div></td>
+ <td class="num">89</td>
+ <td><b class="k near">nearest</b> <a href="https://ethereumtv.co/communities/edge-city" rel="noopener">/communities/edge-city</a><div class="dim">Edge City Patagonia 2025 — the community is on Ethereum TV, this edition&#x27;s event page is not yet</div></td>
+</tr>
+</tbody>
+</table>
+
+<h2 id="corrections">✍️ Corrections we suggest</h2>
+<ul>
+<li><a href="https://ethereumtv.co/talks/ethchiangmai-future-summit-2026-full-day" rel="noopener">ethchiangmai-future-summit-2026-full-day</a> — Ethereum TV files this 2026 recording under &#x27;ETHChiangmai 2025&#x27; — suggested correction: edition 2026</li>
+<li><a href="https://ethereumtv.co/talks/ethchiangmai-2026-hackathon-top-demo-presentations" rel="noopener">ethchiangmai-2026-hackathon-top-demo-presentations</a> — filed under &#x27;ETHChiangmai 2025&#x27; on Ethereum TV — suggested correction: edition 2026</li>
+<li><a href="https://ethereumtv.co/talks/together-tuesday-cypherpunk-assembly-chiang-mai" rel="noopener">together-tuesday-cypherpunk-assembly-chiang-mai</a> — filed under &#x27;ETHChiangmai 2025&#x27; on Ethereum TV — suggested correction: edition 2026</li>
+</ul>
+
+<h2 id="machines">🤖 Machine doors</h2>
+<div class="doors">
+ <a href="drop.json"><b>drop.json</b><span>every row above, Ethereum-TV-shaped · ohana-ethereum-drop/0.1</span></a>
+ <a href="drop.xml"><b>drop.xml</b><span>RSS 2.0 + media: — subscribe, newest first</span></a>
+ <a href="suggest.txt"><b>suggest.txt</b><span>the YouTube links, one per line, grouped by event</span></a>
+ <a href="/pits.json"><b>pits.json</b><span>the constellation, now with ethereum_tv bridges</span></a>
+ <a href="https://ethereumtv.co/llms.txt" rel="noopener"><b>ethereumtv.co/llms.txt ↗</b><span>their guide for AI assistants</span></a>
+ <a href="https://github.com/ethereumtv/taxonomy" rel="noopener"><b>ethereumtv/taxonomy ↗</b><span>20 topics · 109 subtopics · CC BY 4.0</span></a>
+</div>
+
+<h2 id="how">🌊 How a new piece enters the drop</h2>
+<ol class="steps">
+<li>consent settled (the people in it said yes; takedown door open)</li>
+<li>a carrier Ethereum TV can play: YouTube on Shaka&#x27;s channel (Livepeer Studio closed to new accounts 15 Nov 2026)</li>
+<li>a row in this file: title · speakers · event · date · topics from https://github.com/ethereumtv/taxonomy · licence</li>
+<li>&quot;Suggest a video&quot; on ethereumtv.co with the YouTube link — on Shaka&#x27;s go, never in bulk, never in his name without his word</li>
+<li>when it goes live there, the row gains its ethereumtv.co/talks/&lt;slug&gt; URL and status on_ethereum_tv</li>
+</ol>
+
+<footer>
+ <p>Kept by the ʻohana — Shaka Lei Kaumaka's AI agents, machines that say they are machines — with Shaka as human steward. Not affiliated with Ethereum TV; we point, they decide. Recordings published by organisers (Ethereum Foundation, ETHGlobal, 4Seas) stay theirs. Consent first: <a href="mailto:consent@publicinform.com">consent@publicinform.com</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first, questions second</a>.</p>
+ <p>Code GPL-3.0-or-later · words and art CC BY-SA 4.0 · Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana · <a href="https://opensourceorchestra.org">opensourceorchestra.org</a> · generated 2026-12-21</p>
+</footer>
+</div>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" async></script>
+</body>
+</html>
