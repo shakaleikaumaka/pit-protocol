@@ -45,8 +45,8 @@
  "counts": {
   "films": 21,
   "on_ethereum_tv": 4,
-  "suggested": 5,
-  "ready_to_suggest": 5,
+  "suggested": 10,
+  "ready_to_suggest": 0,
   "needs_youtube_carrier": 7,
   "pits": 18,
   "pit_sessions_total": 449
@@ -164,7 +164,7 @@
    "consent": "the bard's own set at a public gathering; already public on his channel",
    "suggested": "2026-12-21T08:46Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=1QXzKjXwIbc",
-   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-sunday-improvisations",
@@ -185,7 +185,7 @@
    "consent": "the bard's own set; already public on his channel",
    "suggested": "2026-12-21T08:47Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=ymfsVH0R5Pk",
-   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-zu-townhall-call",
@@ -207,7 +207,7 @@
    "consent": "public call-in session; already public on his channel",
    "suggested": "2026-12-21T08:47Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=MGYtucMtuGQ",
-   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-together-tuesday-warmup",
@@ -228,7 +228,7 @@
    "consent": "the bard's own jam; already public on his channel",
    "suggested": "2026-12-21T08:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=KB1orWr0Nq4",
-   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-wamotopia",
@@ -247,7 +247,7 @@
    "consent": "public gathering recording; already public on his channel",
    "suggested": "2026-12-21T08:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=cJHBsg6gH40",
-   "status_label": "📨 suggested to Ethereum TV · in their review (21 Dec 2026, on Shaka's go)"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm2026-wamo-opening",
@@ -262,10 +262,11 @@
     "/topics/community/pop-up-cities"
    ],
    "pit": "https://4seaspit.com/pit/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "public gathering recording; already public on his channel",
+   "suggested": "2026-12-23T07:44Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=hH0Meipf9Xs",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "ethcm-jam-1",
@@ -282,10 +283,11 @@
     "/topics/art/music"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own jam; already public on his channel (title on YouTube says 2025 — the season that ran into Jan 2026)",
+   "suggested": "2026-12-23T07:45Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\"",
    "watch": "https://www.youtube.com/watch?v=WuDaobnouog",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "devconnect-ba-2025-day1",
@@ -302,10 +304,11 @@
     "/topics/community"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own vlog from a public event; already public on his channel",
+   "suggested": "2026-12-23T07:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\" · event chip sent as their \"Add as a new name\" = \"Devconnect Argentina 2025\" (their event page heading; the plain entity sits past their 8-row search cap)",
    "watch": "https://www.youtube.com/watch?v=OVZcvPsAp_Y",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "devconnect-ba-2025-day3a",
@@ -322,10 +325,11 @@
     "/topics/community"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own vlog from a public event; already public on his channel",
+   "suggested": "2026-12-23T07:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\" · event chip sent as their \"Add as a new name\" = \"Devconnect Argentina 2025\" (their event page heading; the plain entity sits past their 8-row search cap)",
    "watch": "https://www.youtube.com/watch?v=Abd39v-vdes",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "devconnect-ba-2025-day3b",
@@ -342,10 +346,11 @@
     "/topics/community"
    ],
    "pit": "https://shakapit.com/",
-   "status": "ready_to_suggest",
+   "status": "suggested",
    "consent": "the bard's own vlog from a public event; already public on his channel",
+   "suggested": "2026-12-23T07:48Z · HTTP 201 · \"We've received your suggestion. Videos are added after review.\" · event chip sent as their \"Add as a new name\" = \"Devconnect Argentina 2025\" (their event page heading; the plain entity sits past their 8-row search cap)",
    "watch": "https://www.youtube.com/watch?v=lSkfqiTxYq8",
-   "status_label": "📺 ready to suggest (YouTube) — waits for Shaka's go"
+   "status_label": "📨 suggested to Ethereum TV · in their review (21 + 23 Dec 2026, on Shaka's go)"
   },
   {
    "id": "pit-theater-s1-pilot",
